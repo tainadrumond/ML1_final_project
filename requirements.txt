@@ -3,3 +3,6 @@ matplotlib==3.10.7
 pandas==2.3.3
 altair==5.5.0
 kaggle==1.7.4.5
+vegafusion==2.0.3
+scikit-learn==1.7.2
+statsmodels==0.14.5
