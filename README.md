@@ -13,6 +13,8 @@ Integrantes do grupo:
 - Thiago Vinicius Alves de Oliveira
 - Tomaz de Lucena Cavalcante
 
+Slides da apresentação : https://docs.google.com/presentation/d/1WdW7Jb_xdMulG-OL3mewSnybzoszW-1rYARCN8bFDmQ/edit?usp=sharing
+
 # Como configurar o ambiente com o projeto
 
 No terminal, dentro do diretório desejado, execute o seguinte comando para clonar esse repositório:
